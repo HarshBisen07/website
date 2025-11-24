@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harsh Bisen - Product Management & Systems Engineering</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&family=Montserrat:wght@500;700&display=swap" rel="stylesheet">
+    <style>
+        /* BASE STYLES */
+        :root {
+            --primary-color: #2c3e50; /* Dark Blue/Grey */
+            --secondary-color: #3498db; /* Blue */
+            --background-color: #ecf0f1; /* Light Grey */
+            --text-color: #2c3e50;
+            --white: #ffffff;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--background-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 20px;
+            background-color: var(--white);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        /* HEADER */
+        .header {
+            background-color: var(--primary-color);
+            color: var(--white);
+            padding: 30px 40px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-family: 'Montserrat', sans-serif;
+            margin: 0;
+            font-size: 2.5em;
+            letter-spacing: 1px;
+        }
+
+        .header p {
+            margin: 5px 0 20px;
+            font-size: 1.1em;
+            font-weight: 300;
+        }
+
+        .contact-info a {
+            color: var(--secondary-color);
+            text-decoration: none;
+            margin: 0 10px;
+            font-weight: 500;
+            color: var(--white); /* Keep links white for contrast */
+            border-bottom: 1px solid transparent;
+            transition: border-bottom 0.2s;
+        }
+        .contact-info a:hover {
+            border-bottom: 1px solid var(--secondary-color);
+        }
+
+        /* SECTIONS */
+        .section {
+            padding: 20px 0;
+        }
+
+        .section-title {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.5em;
+            color: var(--secondary-color);
+            border-bottom: 2px solid var(--secondary-color);
+            padding-bottom: 5px;
+            margin-bottom: 20px;
+        }
+
+        /* EXPERIENCE & PROJECTS */
+        .item, .project-item {
+            margin-bottom: 25px;
+            padding-left: 15px;
+            border-left: 3px solid var(--secondary-color);
+        }
+
+        .item h3, .project-item h3 {
+            font-size: 1.2em;
+            color: var(--primary-color);
+            margin: 0 0 2px;
+        }
+
+        .item p, .project-item p {
+            font-size: 0.9em;
+            color: #7f8c8d;
+            margin: 0 0 10px;
+        }
+
+        .item ul, .project-item ul {
+            list-style: disc;
+            padding-left: 20px;
+            margin-top: 5px;
+        }
+        
+        .item li, .project-item li {
+            margin-bottom: 5px;
+        }
+
+        /* SKILLS */
+        .skills-group {
+            margin-bottom: 15px;
+        }
+        
+        .skills-group h4 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1em;
+            color: var(--primary-color);
+            margin: 0 0 5px;
+            display: inline-block;
+            padding-right: 10px;
+        }
+
+        .skills-list {
+            display: inline;
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+        
+        .skills-list li {
+            display: inline;
+            margin-right: 10px;
+            padding: 4px 8px;
+            background-color: #f1c40f; /* Yellow accent */
+            color: var(--primary-color);
+            border-radius: 3px;
+            font-size: 0.85em;
+            font-weight: 700;
+        }
+
+        /* MEDIA QUERIES for Responsiveness */
+        @media (max-width: 600px) {
+            .container {
+                margin: 20px;
+                padding: 10px;
+            }
+            .header {
+                padding: 20px 10px;
+            }
+            .header h1 {
+                font-size: 2em;
+            }
+            .contact-info {
+                display: flex;
+                flex-direction: column;
+                gap: 5px;
+            }
+            .contact-info a {
+                margin: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <h1>HARSH BISEN</h1>
+        <p>Technical Product Management & Systems Engineering</p>
+        <div class="contact-info">
+            <a href="tel:+14432867830">Baltimore, MD | +1 (443) 286-7830</a>
+            <a href="mailto:harshbisen999@gmail.com">harshbisen999@gmail.com</a>
+            <a href="https://linkedin.com/in/harsh-bisen" target="_blank">linkedin.com/in/harsh-bisen</a>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2 class="section-title">PROFESSIONAL EXPERIENCE</h2>
+        <div class="item">
+            <h3>System Engineer <span style="float:right; font-weight:normal; color:#7f8c8d;">Jun 2019 - May 2025</span></h3>
+            <p>Emerson Export Engineering Centre (EEEC) | Nashik, India</p>
+            <ul>
+                <li>Managed a \$100M+ automation portfolio across 8+ global programs (pharma, oil & gas, chemical), ensuring delivery within 2% budget variance and full regulatory compliance.</li>
+                <li>Secured almost 30% additional change orders from clients, directly increasing billable scope and overall project profitability.</li>
+                <li>Led project kickoffs to capture business and technical requirements, translating them into engineering tasks and limiting schedule slippage within 5%.</li>
+                <li>Managed automation projects (5-8 member cross-functional team) integrating DeltaV DCS, hardware, and HMI/SCADA systems to enhance reliability and streamline commissioning.</li>
+                <li>Delivered FDA-compliant plant qualifications (IQ/OQ) for Pfizer & Dr. Reddy's facilities, ensuring full cGMP readiness and audit compliance.</li>
+            </ul>
+        </div>
+        <div class="item">
+            <h3>System Engineer <span style="float:right; font-weight:normal; color:#7f8c8d;">Aug 2015 - May 2019</span></h3>
+            <p>Emerson Export Engineering Centre (EEEC) | Nashik, India</p>
+             <ul>
+                <li>Collaborated with five third-party vendors for PLC and subsystem integration, driving hardware-software interoperability and aligning external deliverables with project milestones.</li>
+                <li>Mentored and onboarded ten junior engineers, guiding them through system architecture and project documentation to accelerate onboarding and boost team productivity.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2 class="section-title">KEY PROJECTS (Product & Strategy Focus)</h2>
+        <div class="project-item">
+            <h3>Kahana - AI-Powered Ergonomic Browser "Oasis" (JHPMC Pro-Bono)</h3>
+            <p>Facilitator & POC | Sep 2025 - Present | Baltimore, MD</p>
+            <ul>
+                <li>Led a JHU team of 6 to scale user research (21→200+), ran **agile sprints**, and translated insights into **MVP personas** and a **product roadmap** for the AI workspace "Oasis".</li>
+            </ul>
+        </div>
+        <div class="project-item">
+            <h3>Checkpoint Surgical - Shoulder Market Expansion (Graduate Capstone)</h3>
+            <p>Graduate Capstone Consultant | Oct 2025 - Present | Baltimore, MD</p>
+            <ul>
+                <li>Interviewed 10+ surgeons, distributors, and sales reps to identify adoption barriers; designed a **fellowship-based go-to-market strategy** to drive early adoption.</li>
+            </ul>
+        </div>
+        <div class="project-item">
+            <h3>Johns Hopkins Bayview Medical Center - Triage Optimization</h3>
+            <p>Project Lead | Sep 2025 - Oct 2025 | Baltimore, MD</p>
+            <ul>
+                <li>Analyzed patient flow data and mapped triage bottlenecks; redesigned workflows and standardized processes that **improved patient throughput by 20%**.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2 class="section-title">SKILLS & EXPERTISE</h2>
+        <div class="skills-group">
+            <h4>Product Management:</h4>
+            <ul class="skills-list">
+                <li>Roadmapping</li>
+                <li>Go-to-Market</li>
+                <li>Agile/Scrum</li>
+                <li>MVP Design</li>
+                <li>Data-Driven Decision Making</li>
+            </ul>
+        </div>
+        <div class="skills-group">
+            <h4>Technical Systems:</h4>
+            <ul class="skills-list">
+                <li>DeltaV DCS</li>
+                <li>HMI/SCADA</li>
+                <li>Hardware Design</li>
+                <li>Complex Configuration</li>
+            </ul>
+        </div>
+        <div class="skills-group">
+            <h4>Analytics & Tools:</h4>
+            <ul class="skills-list">
+                <li>Power BI</li>
+                <li>Tableau</li>
+                <li>MS Office Suite</li>
+                <li>Jira/Confluence (Add if you use them!)</li> 
+                <li>SQL (If you can query databases)</li>
+            </ul>
+        </div>
+        <div class="skills-group">
+            <h4>Leadership:</h4>
+            <ul class="skills-list">
+                <li>Cross-Functional Team Management</li>
+                <li>Stakeholder Communication</li>
+                <li>Process Optimization</li>
+                <li>Mentorship</li>
+            </ul>
+        </div>
+    </div>
+    
+    <div class="section">
+        <h2 class="section-title">EDUCATION</h2>
+        <div class="item" style="border-left: 3px solid #7f8c8d;">
+            <h3>Johns Hopkins University <span style="float:right; font-weight:normal; color:#7f8c8d;">Aug 2025 - Dec 2026</span></h3>
+            <p>Master of Engineering Management (MSEM) | Baltimore, MD</p>
+            <p style="margin-top: -5px;">Coursework includes: Innovation & Growth, Accounting & Finance, Risk & Decision Analysis, Product Management.</p>
+        </div>
+        <div class="item" style="border-left: 3px solid #7f8c8d;">
+            <h3>K.K. Wagh Institute of Engineering and Research, SPPU</h3>
+            <p>Bachelor of Engineering in Electronics | Nashik, India</p>
+        </div>
+    </div>
+
+</div>
+</body>
+</html>
